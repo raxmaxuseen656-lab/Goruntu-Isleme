@@ -1,777 +1,681 @@
-# Goruntu-Isleme
+Ders 1 – Python Turtle ile Yedi Renkli Daire Çizimi
+1. Giriş
 
-Lesson 1 – Seven-Color Circle Drawing Using Python Turtle
+Bu projede, Python'un Turtle Graphics kütüphanesi kullanılarak renkli bir dairesel tasarım oluşturulmaktadır. Program, gökkuşağının yedi farklı rengini temsil eden bölümlere ayrılmış bir daire çizmektedir.
 
-1. Introduction
+2. Amaçlar
+Python ile temel grafik programlamayı öğrenmek.
+Döngülerin ve listelerin kullanımını anlamak.
+Geometrik şekiller çizmek için matematiksel hesaplamalar yapmak.
+Açılar ve koordinatlarla çalışmayı öğrenmek.
+3. Kullanılan Kütüphaneler
+turtle: Grafik çizimleri oluşturmak için.
+math: Matematiksel ve trigonometrik hesaplamalar için.
+4. Uygulama
 
-This project demonstrates how to create a colorful circular design using Python’s Turtle Graphics library. The program draws a circle divided into seven different colors representing the colors of the rainbow.
+Programda yedi farklı renkten oluşan bir liste kullanılmaktadır. Daire yedi eşit bölüme ayrılmaktadır. Bir döngü yardımıyla her bölümün açısı hesaplanmakta ve ilgili renk kullanılarak çizim gerçekleştirilmektedir.
 
-2. Objectives
+5. Beklenen Çıktı
 
-* Learn basic Python graphics programming.
-* Understand loops and lists.
-* Use mathematical calculations to draw geometric shapes.
-* Practice working with angles and coordinates.
+Beyaz bir arka plan üzerinde yedi farklı renkten oluşan dairesel bir tasarım.
 
-3. Libraries Used
+6. Sonuç
 
-* turtle: For drawing graphics.
-* math: For mathematical and trigonometric calculations.
+Bu uygulama, Python programlamasında döngülerin, matematiksel fonksiyonların ve grafik çizim tekniklerinin kullanımını göstermektedir.
 
-4. Implementation
+Ders 3 – İlgi Bölgesi (ROI) ve Görüntü Dönüşümleri
+1. Giriş
 
-The program uses a list of seven colors and divides a circular shape into seven sections. A loop calculates the angles and draws each colored section.
+Bu derste, bir görüntü üzerinde belirli bir alanın seçilmesi ve seçilen alana farklı görüntü dönüşümlerinin uygulanması ele alınmaktadır. Seçilen bu alan, İlgi Bölgesi (Region of Interest, ROI) olarak adlandırılmaktadır.
 
-5. Expected Output
+2. Amaçlar
+İlgi Bölgesi (ROI) kavramını anlamak.
+Görüntü kırpma ve yeniden boyutlandırma işlemlerini öğrenmek.
+Görüntü döndürme işlemini uygulamak.
+Dijital yakınlaştırma işlemini gerçekleştirmek.
+Görüntü koordinat sistemini anlamak.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-A circular design containing seven different colors on a white background.
+Program, bir görüntüyü yükleyerek belirlenen koordinatlar aracılığıyla dikdörtgen şeklinde bir ilgi bölgesi seçmektedir.
 
-6. Conclusion
+Seçilen bölge üzerinde kırpma, döndürme ve dijital yakınlaştırma gibi işlemler gerçekleştirilmektedir.
 
-This exercise demonstrates the use of Python loops, mathematical functions, and graphical drawing techniques.
+5. Beklenen Çıktı
 
-⸻
+Orijinal görüntünün, seçilen ilgi bölgesinin, döndürülmüş görüntünün ve yakınlaştırılmış görüntünün karşılaştırmalı olarak gösterilmesi.
 
-Lesson 3 – Region of Interest (ROI) and Image Transformations
+6. Sonuç
 
-1. Introduction
+İlgi bölgesi seçimi ve görüntü dönüşümleri, belirli görüntü alanlarının analiz edilmesini ve işlenmesini sağladığı için bilgisayarlı görü uygulamalarında önemli bir yere sahiptir.
 
-This lesson focuses on selecting a specific area of an image, known as the Region of Interest (ROI), and applying different image transformations.
+Ders 4 – Görüntü Aritmetiği ve Filigran Ekleme
+1. Giriş
 
-2. Objectives
+Bu derste, dijital görüntüler üzerinde gerçekleştirilen aritmetik işlemler ve görüntülere filigran (watermark) ekleme yöntemleri incelenmektedir.
 
-* Understand Region of Interest (ROI).
-* Learn image cropping and resizing.
-* Apply image rotation.
-* Perform digital zoom.
-* Understand image coordinates.
+2. Amaçlar
+Görüntü toplama ve çıkarma işlemlerini anlamak.
+Piksel yoğunluğu üzerinde gerçekleştirilen işlemleri öğrenmek.
+NumPy ve OpenCV aritmetik işlemleri arasındaki farkları incelemek.
+Görüntülere filigran oluşturmayı ve uygulamayı öğrenmek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+OS
+4. Uygulama
 
-3. Libraries Used
+Programda NumPy ve OpenCV kullanılarak gerçekleştirilen aritmetik işlemler karşılaştırılmaktadır.
 
-* OpenCV
-* NumPy
+Ayrıca bir filigran katmanı oluşturularak orijinal görüntüyle birleştirilmektedir.
 
-4. Implementation
+Görüntü toplama ve harmanlama işlemleri için cv2.add() ve cv2.addWeighted() fonksiyonları kullanılmaktadır.
 
-The program loads an image and selects a specific rectangular region using coordinates. It then applies transformations such as cropping, rotation, and digital zoom.
+5. Beklenen Çıktı
 
-5. Expected Output
+Aritmetik işlemler sonucunda değişime uğramış görüntüler ve üzerine filigran eklenmiş son görüntü.
 
-A comparison of the original image, selected ROI, rotated image, and zoomed image.
+6. Sonuç
 
-6. Conclusion
+Görüntü aritmetiği, dijital görüntü işlemenin temel konularından biridir. Filigran uygulamaları ise görüntülerin tanımlanması ve korunması açısından önemlidir.
 
-ROI selection and image transformations are important techniques in computer vision because they allow specific image regions to be analyzed and processed.
+Ders 5 – Canny Kenar Algılama ve Video İşleme
+1. Giriş
 
-⸻
+Bu derste, Canny algoritması kullanılarak video görüntülerinde kenar algılama işlemi gerçekleştirilmektedir. Bu yöntem, görüntülerdeki önemli sınırların ve yapısal özelliklerin belirlenmesini sağlamaktadır.
 
-Lesson 4 – Image Arithmetic and Watermarking
+2. Amaçlar
+Kenar algılama kavramını anlamak.
+Gri tonlamaya dönüştürme işlemini öğrenmek.
+Gaussian bulanıklaştırma yöntemini uygulamak.
+Canny kenar algılama algoritmasını kullanmak.
+Video karelerini işlemek ve kaydetmek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+OS
+4. Uygulama
 
-1. Introduction
+Program, video karelerini gri tonlamalı görüntülere dönüştürmektedir.
 
-This lesson explores arithmetic operations on digital images and demonstrates how to add a watermark to an image.
+Ardından Gaussian bulanıklaştırma uygulanarak görüntüdeki gürültü azaltılmaktadır.
 
-2. Objectives
+Canny algoritması kullanılarak kenarlar belirlenmekte ve tespit edilen kenarlar orijinal video kareleri üzerinde gösterilmektedir.
 
-* Understand image addition and subtraction.
-* Learn pixel intensity operations.
-* Understand the difference between NumPy arithmetic and OpenCV arithmetic.
-* Create and apply image watermarks.
+İşlenen kareler yeni bir video dosyası olarak kaydedilmektedir.
 
-3. Libraries Used
+5. Beklenen Çıktı
 
-* OpenCV
-* NumPy
-* OS
+Algılanan kenarların yeşil renkle vurgulandığı işlenmiş bir video.
 
-4. Implementation
+6. Sonuç
 
-The program compares arithmetic operations using NumPy and OpenCV. It also generates a watermark layer and combines it with the original image.
+Canny kenar algılama yöntemi; nesne tanıma, görüntü analizi ve sınır belirleme gibi bilgisayarlı görü uygulamalarında yaygın olarak kullanılmaktadır.
 
-OpenCV functions such as cv2.add() and cv2.addWeighted() are used to perform image operations and blending.
+Ders 6 – Histogram Analizi
+1. Giriş
 
-5. Expected Output
+Bu derste, görüntülerin parlaklık, kontrast ve piksel yoğunluğu dağılımlarını incelemek amacıyla histogram analizi gerçekleştirilmektedir.
 
-Images displaying arithmetic changes and a final image containing a watermark.
+2. Amaçlar
+Görüntü histogramlarını anlamak.
+Piksel yoğunluk değerlerini analiz etmek.
+Ortalama parlaklık değerini hesaplamak.
+Görüntü kontrastını incelemek.
+Farklı görüntü koşullarını karşılaştırmak.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-6. Conclusion
+Program, farklı parlaklık ve kontrast seviyelerine sahip gri tonlamalı görüntüler oluşturmaktadır.
 
-Image arithmetic is an important foundation of digital image processing. Watermarking is useful for image identification and protection.
+Bu görüntülerin histogramları hesaplanmakta ve istatistiksel ölçümler kullanılarak görüntü kalitesi değerlendirilmektedir.
 
-⸻
+5. Beklenen Çıktı
 
-Lesson 5 – Canny Edge Detection and Video Processing
+Karanlık, düşük kontrastlı, normal ve parlak görüntülerin histogram grafikleriyle birlikte karşılaştırılması.
 
-1. Introduction
+6. Sonuç
 
-This lesson demonstrates edge detection in video using the Canny algorithm. It identifies important boundaries and visual structures in video frames.
+Histogram analizi, görüntü kalitesinin değerlendirilmesine ve uygun görüntü iyileştirme yöntemlerinin seçilmesine yardımcı olmaktadır.
 
-2. Objectives
+Ders 7 – Görüntü Kontrastını İyileştirme Teknikleri
+1. Giriş
 
-* Understand edge detection.
-* Learn grayscale conversion.
-* Apply Gaussian Blur.
-* Use the Canny edge detection algorithm.
-* Process and save video frames.
+Bu derste, histogram tabanlı yöntemler kullanılarak görüntülerin parlaklık ve kontrast özelliklerinin iyileştirilmesi ele alınmaktadır.
 
-3. Libraries Used
+2. Amaçlar
+Kontrast iyileştirme kavramını anlamak.
+Histogram germe yöntemini öğrenmek.
+Histogram eşitleme işlemini uygulamak.
+CLAHE yöntemini anlamak.
+Gri tonlamalı ve renkli görüntü iyileştirme yöntemlerini karşılaştırmak.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-* OpenCV
-* NumPy
-* OS
+Programda normalizasyon, histogram eşitleme ve Kontrast Sınırlamalı Adaptif Histogram Eşitleme (CLAHE) yöntemleri uygulanmaktadır.
 
-4. Implementation
+Renkli görüntülerde ise LAB renk uzayı kullanılarak renk bilgisi mümkün olduğunca korunurken parlaklık ve kontrast iyileştirilmektedir.
 
-The program converts video frames into grayscale images, applies Gaussian smoothing, and detects edges using the Canny algorithm. The detected edges are combined with the original video frame.
+5. Beklenen Çıktı
 
-The processed frames are saved as a new video file.
+Orijinal görüntü ile farklı kontrast iyileştirme yöntemleri uygulanmış görüntülerin karşılaştırılması.
 
-5. Expected Output
+6. Sonuç
 
-A processed video showing detected edges highlighted in green.
+Kontrast iyileştirme teknikleri, görüntülerin görünürlüğünü artırmakta ve önemli ayrıntıların daha kolay belirlenmesini sağlamaktadır.
 
-6. Conclusion
+Ders 8 – Gerçek Zamanlı Histogram Analizi
+1. Giriş
 
-Canny edge detection is an important computer vision technique used in object recognition, image analysis, and boundary detection.
+Bu derste, kamera veya video kaynağından alınan görüntüler üzerinde gerçek zamanlı histogram analizi gerçekleştirilmektedir.
 
-⸻
+Bu uygulama sayesinde video sırasında parlaklık ve kontrast değişimleri gözlemlenebilmektedir.
 
-Lesson 6 – Histogram Analysis
+2. Amaçlar
+Gerçek zamanlı görüntü işleme kavramını anlamak.
+Görüntü histogramlarını hesaplamak.
+Parlaklık ve kontrast analizi yapmak.
+Video akışlarıyla çalışmak.
+Histogram bilgilerini dinamik olarak görüntülemek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-1. Introduction
+Program, kamera veya video dosyasından görüntü karelerini almaktadır.
 
-This lesson focuses on analyzing image histograms to understand brightness, contrast, and pixel intensity distribution.
+Her kare için histogram hesaplanmakta ve sonuçlar orijinal görüntüyle birlikte gösterilmektedir.
 
-2. Objectives
+Kullanıcı, çalışma sırasında farklı görüntü iyileştirme modlarını seçebilmektedir.
 
-* Understand image histograms.
-* Analyze pixel intensity values.
-* Calculate mean brightness.
-* Examine image contrast.
-* Compare different image conditions.
+5. Beklenen Çıktı
 
-3. Libraries Used
+Kamera görüntüsünün ve ilgili histogram grafiğinin aynı anda gösterildiği canlı bir video penceresi.
 
-* OpenCV
-* NumPy
+6. Sonuç
 
-4. Implementation
+Gerçek zamanlı histogram analizi, görüntü kalitesinin izlenmesinde ve aydınlatma koşullarının dijital görüntüler üzerindeki etkisinin anlaşılmasında önemli bir yöntemdir.
 
-The program generates and analyzes grayscale images with different brightness and contrast levels. It calculates histogram information and uses statistical measurements to evaluate image quality.
+Ders 9 – Gaussian ve Tuz-Biber Gürültüsü
+1. Giriş
 
-5. Expected Output
+Bu deneyde, farklı gürültü türlerinin dijital görüntüler üzerindeki etkileri incelenmektedir.
 
-Histogram graphs and image comparisons showing dark, low-contrast, normal, and bright images.
+2. Amaçlar
+Gaussian gürültüsünü anlamak.
+Tuz-biber gürültüsünü öğrenmek.
+Gürültünün görüntü kalitesine etkisini incelemek.
+Temiz ve gürültülü görüntüleri karşılaştırmak.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-6. Conclusion
+Programda normal dağılımdan elde edilen rastgele değerler kullanılarak Gaussian gürültüsü oluşturulmaktadır.
 
-Histogram analysis helps us understand image quality and select suitable enhancement methods.
+Tuz-biber gürültüsü ise rastgele seçilen bazı piksellerin siyah veya beyaz değerlere dönüştürülmesiyle oluşturulmaktadır.
 
-⸻
+5. Beklenen Çıktı
 
-Lesson 7 – Image Contrast Enhancement Techniques
+Orijinal görüntünün, Gaussian gürültüsü eklenmiş görüntünün ve tuz-biber gürültüsü eklenmiş görüntünün karşılaştırılması.
 
-1. Introduction
+6. Sonuç
 
-This lesson explores different techniques for improving image brightness and contrast using histogram-based methods.
+Gürültü simülasyonu, görüntü bozulmalarının anlaşılmasını sağlamakta ve uygun gürültü giderme yöntemlerinin seçilmesine yardımcı olmaktadır.
 
-2. Objectives
+Ders 10 – Gerçek Zamanlı Gürültü Giderme
+1. Giriş
 
-* Understand contrast enhancement.
-* Learn histogram stretching.
-* Apply histogram equalization.
-* Understand CLAHE.
-* Compare grayscale and color enhancement.
+Bu derste, farklı görüntü filtreleme yöntemleri kullanılarak gerçek zamanlı gürültü azaltma işlemleri gerçekleştirilmektedir.
 
-3. Libraries Used
+2. Amaçlar
+Görüntü gürültüsünü anlamak.
+Ortalama filtreleme yöntemini öğrenmek.
+Gaussian filtreleme uygulamak.
+Medyan filtreleme uygulamak.
+Bilateral filtreleme yöntemini anlamak.
+Görüntü keskinliğini karşılaştırmak.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+Time
+4. Uygulama
 
-* OpenCV
-* NumPy
+Program, canlı video görüntülerini alarak farklı filtreleme yöntemlerini uygulamaktadır.
 
-4. Implementation
+Kullanıcı, klavye kontrolleri aracılığıyla ortalama, Gaussian, medyan ve bilateral filtreler arasında geçiş yapabilmektedir.
 
-The program applies several enhancement techniques, including normalization, histogram equalization, and Contrast Limited Adaptive Histogram Equalization (CLAHE).
+Orijinal ve filtrelenmiş görüntüler karşılaştırılmakta, ayrıca Laplasyen varyansı kullanılarak görüntü keskinliği ölçülmektedir.
 
-For color images, the LAB color space is used to improve brightness while preserving color information.
+5. Beklenen Çıktı
 
-5. Expected Output
+Orijinal görüntü, filtrelenmiş görüntü ve filtreleme sonucunda oluşan farkların üç ayrı panelde gösterilmesi.
 
-A comparison of original and enhanced images using different contrast enhancement methods.
+6. Sonuç
 
-6. Conclusion
+Görüntü filtreleme yöntemleri, önemli görsel bilgileri mümkün olduğunca koruyarak gürültüyü azaltmak için kullanılmaktadır.
 
-Contrast enhancement improves image visibility and makes important details easier to identify.
+Ders 11 – Kenar Algılamadan Önce Görüntüler Neden Bulanıklaştırılır?
+1. Giriş
 
-⸻
+Bu derste, kenar algılama algoritmaları uygulanmadan önce görüntü yumuşatma işleminin neden önemli olduğu açıklanmaktadır.
 
-Lesson 8 – Real-Time Histogram Analysis
+2. Amaçlar
+Görüntü gürültüsünü anlamak.
+Gaussian yumuşatma yöntemini öğrenmek.
+Canny kenar algılama algoritmasını anlamak.
+Bulanıklaştırma öncesi ve sonrası kenar algılama sonuçlarını karşılaştırmak.
+Gürültüden kaynaklanan yanlış kenarları belirlemek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-1. Introduction
+Program, farklı geometrik şekiller ve gürültü içeren bir test görüntüsü oluşturmaktadır.
 
-This lesson demonstrates real-time histogram analysis using a webcam or video source. It allows users to observe changes in image brightness and contrast while the video is running.
+İlk olarak gürültülü görüntüye doğrudan Canny kenar algılama uygulanmaktadır.
 
-2. Objectives
+Daha sonra Gaussian bulanıklaştırma uygulanmış görüntü üzerinde aynı işlem gerçekleştirilmektedir.
 
-* Understand real-time image processing.
-* Calculate image histograms.
-* Analyze brightness and contrast.
-* Work with video streams.
-* Display histogram information dynamically.
+Her iki durumda tespit edilen kenar piksel sayıları hesaplanarak sonuçlar karşılaştırılmaktadır.
 
-3. Libraries Used
+5. Beklenen Çıktı
 
-* OpenCV
-* NumPy
+Gaussian bulanıklaştırmanın Canny kenar algılama öncesinde istenmeyen kenarları nasıl azalttığını gösteren karşılaştırmalı görüntüler.
 
-4. Implementation
+6. Sonuç
 
-The program captures frames from a webcam or video file. Each frame is processed to calculate its histogram and display the results alongside the original image.
+Bulanıklaştırma işlemi, görüntü gürültüsünü azaltarak gereksiz kenarların tespit edilmesini önlemeye yardımcı olmakta ve kenar algılama sonuçlarını iyileştirmektedir.
 
-Different image enhancement modes can also be selected during operation.
+Ders 12 – Adaptif Eşikleme
+1. Giriş
 
-5. Expected Output
+Bu derste, görüntülerdeki nesneleri arka plandan ayırmak amacıyla kullanılan eşikleme teknikleri incelenmektedir.
 
-A live video window displaying the camera image and its corresponding histogram.
+2. Amaçlar
+İkili eşikleme yöntemini anlamak.
+Adaptif eşikleme yöntemini öğrenmek.
+Otsu eşikleme yöntemini anlamak.
+Global ve yerel eşikleme yöntemlerini karşılaştırmak.
+Farklı eşikleme parametrelerini analiz etmek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-6. Conclusion
+Programda sabit eşikleme, Otsu eşikleme ve adaptif eşikleme yöntemleri karşılaştırılmaktadır.
 
-Real-time histogram analysis is useful for monitoring image quality and understanding how lighting conditions affect digital images.
+Ayrıca Gaussian ve ortalama tabanlı adaptif eşikleme yöntemleri uygulanmaktadır.
 
-⸻
+Gerçek zamanlı işlem sırasında farklı parametreler değiştirilebilmektedir.
 
-Lesson 9 – Gaussian and Salt-and-Pepper Noise
+5. Beklenen Çıktı
 
-1. Introduction
+Orijinal görüntü ile farklı eşikleme yöntemlerinden elde edilen sonuçların karşılaştırılması.
 
-This experiment demonstrates how different types of noise affect digital images.
+6. Sonuç
 
-2. Objectives
+Adaptif eşikleme, eşik değerlerini görüntünün yerel bölgelerine göre hesapladığı için özellikle düzensiz aydınlatma koşullarına sahip görüntülerde yararlıdır.
 
-* Understand Gaussian noise.
-* Understand salt-and-pepper noise.
-* Learn how noise affects image quality.
-* Compare clean and noisy images.
+Ders 13 – Morfolojik Görüntü İşleme
+1. Giriş
 
-3. Libraries Used
+Bu derste, ikili görüntülerin temizlenmesi ve nesne şekillerinin iyileştirilmesi amacıyla kullanılan morfolojik işlemler ele alınmaktadır.
 
-* OpenCV
-* NumPy
+2. Amaçlar
+İkili görüntü maskelerini anlamak.
+Morfolojik açma işlemini öğrenmek.
+Morfolojik kapama işlemini öğrenmek.
+Gürültü giderme yöntemlerini anlamak.
+Delikleri ve bağlantılı bölgeleri tespit etmek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-4. Implementation
+Program, istenmeyen gürültüler ve delikler içeren ikili bir maske oluşturmaktadır.
 
-The program generates Gaussian noise using random values from a normal distribution. It also introduces salt-and-pepper noise by randomly changing selected pixels to black or white.
+Küçük istenmeyen nesneleri kaldırmak ve ana nesnenin yapısını iyileştirmek amacıyla morfolojik işlemler uygulanmaktadır.
 
-5. Expected Output
+Ayrıca kontur hiyerarşisi kullanılarak nesneler ve iç bölgelerindeki delikler belirlenmektedir.
 
-A comparison of the original image, Gaussian noisy image, and salt-and-pepper noisy image.
+5. Beklenen Çıktı
 
-6. Conclusion
+Gürültülü orijinal maske ile morfolojik işlemler sonucunda temizlenmiş maskenin karşılaştırılması.
 
-Noise simulation helps us understand image degradation and prepares us to apply suitable noise reduction techniques.
+6. Sonuç
 
-⸻
+Morfolojik işlemler, ikili görüntülerin temizlenmesinde ve nesne tespiti ile analizine hazırlanmasında önemli bir rol oynamaktadır.
 
-Lesson 10 – Real-Time Noise Removal
+Ders 14 – Renk Maskeleme ve Morfolojik İşlemler
+1. Giriş
 
-1. Introduction
+Bu derste, HSV renk uzayı ve morfolojik işlemler kullanılarak gerçek zamanlı video görüntülerinde belirli renklerin tespit edilmesi ele alınmaktadır.
 
-This lesson demonstrates real-time noise reduction using different image filtering techniques.
+2. Amaçlar
+RGB ve HSV renk uzaylarını anlamak.
+Renk eşikleme yöntemini öğrenmek.
+Renk maskeleri oluşturmak.
+Morfolojik açma ve kapama işlemlerini uygulamak.
+Maskelerdeki istenmeyen gürültüleri gidermek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-2. Objectives
+Program, kameradan alınan görüntüleri HSV renk uzayına dönüştürmektedir.
 
-* Understand image noise.
-* Learn average filtering.
-* Apply Gaussian filtering.
-* Apply median filtering.
-* Understand bilateral filtering.
-* Compare image sharpness.
+Kaydırma çubukları aracılığıyla Hue (renk tonu), Saturation (doygunluk) ve Value (parlaklık) eşik değerleri ayarlanabilmektedir.
 
-3. Libraries Used
+Oluşturulan renk maskesi, morfolojik işlemler kullanılarak temizlenmekte ve ardından orijinal görüntüye uygulanmaktadır.
 
-* OpenCV
-* NumPy
-* Time
+5. Beklenen Çıktı
 
-4. Implementation
+Kamera görüntüsünün, ham renk maskesinin, temizlenmiş maskenin ve tespit edilen renk bölgelerinin canlı olarak gösterilmesi.
 
-The program captures live video and applies different filtering methods. Users can select between average, Gaussian, median, and bilateral filters using keyboard controls.
+6. Sonuç
 
-The program also compares the original and filtered images and measures sharpness using Laplacian variance.
+Renk maskeleme yöntemi; nesne bölütleme, renk tanıma ve otomatik görsel denetim uygulamalarında kullanılmaktadır.
 
-5. Expected Output
+Ders 15 – Kontur Tespiti, Sınırlayıcı Kutular ve Ağırlık Merkezleri
+1. Giriş
 
-Three side-by-side panels showing the original image, filtered image, and differences caused by filtering.
+Bu derste, konturlar kullanılarak nesnelerin tespit edilmesi, konumlarının belirlenmesi ve boyutlarının hesaplanması ele alınmaktadır.
 
-6. Conclusion
+2. Amaçlar
+Kontur tespitini anlamak.
+Sınırlayıcı kutu hesaplamayı öğrenmek.
+Nesnelerin ağırlık merkezlerini hesaplamak.
+Ayrı nesneleri belirlemek.
+Nesneleri alanlarına göre filtrelemek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-Image filtering is essential for reducing noise while maintaining important visual information.
+Program, görüntüleri gri tonlamaya dönüştürmekte ve Gaussian yumuşatma uygulamaktadır.
 
-⸻
+Ardından eşikleme yöntemi kullanılarak ikili bir maske oluşturulmaktadır.
 
-Lesson 11 – Why Do We Blur Images Before Edge Detection?
+Morfolojik işlemlerle istenmeyen gürültüler giderilmektedir.
 
-1. Introduction
+Son olarak konturlar tespit edilerek nesnelerin sınırlayıcı kutuları ve merkez koordinatları hesaplanmaktadır.
 
-This lesson explains why image smoothing is important before applying edge detection algorithms.
+5. Beklenen Çıktı
 
-2. Objectives
+Tespit edilen nesnelerin dikdörtgen sınırlayıcı kutular ve merkez noktalarıyla gösterildiği bir görüntü.
 
-* Understand image noise.
-* Learn Gaussian smoothing.
-* Understand the Canny edge detector.
-* Compare edge detection before and after blurring.
-* Identify false edges caused by noise.
+6. Sonuç
 
-3. Libraries Used
+Kontur tespiti, bilgisayarlı görü alanında nesnelerin tanımlanması, ölçülmesi ve konumlarının belirlenmesi için kullanılan önemli tekniklerden biridir.
 
-* OpenCV
-* NumPy
+Ders 16 – Nesne Takibi
+1. Giriş
 
-4. Implementation
+Bu derste, video kareleri boyunca nesnelerin hareketlerinin takip edilmesi ele alınmaktadır.
 
-The program generates a test image containing different geometric shapes and noise. It applies Canny edge detection directly to the noisy image and compares the result with edge detection after Gaussian blurring.
+Sistem, tespit edilen nesnelere benzersiz kimlik numaraları atayarak hareketlerini izlemektedir.
 
-The number of detected edge pixels is also calculated.
+2. Amaçlar
+Nesne takibi kavramını anlamak.
+Hareketli nesneleri tespit etmek.
+Nesnelerin merkez koordinatlarını hesaplamak.
+Benzersiz nesne kimlikleri oluşturmak.
+Nesne hareketlerini video kareleri boyunca takip etmek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-5. Expected Output
+Programda merkez noktası tabanlı bir takip yöntemi kullanılmaktadır.
 
-A visual comparison showing how Gaussian blurring reduces unwanted edges before Canny processing.
+Her nesnenin merkez koordinatları hesaplanmakta ve önceki karelerde tespit edilen nesnelerin konumlarıyla karşılaştırılmaktadır.
 
-6. Conclusion
+Eşleşen nesnelerin mevcut kimlik numaraları korunurken yeni nesnelere yeni kimlik numaraları atanmaktadır.
 
-Blurring helps reduce noise and improves edge detection accuracy by preventing unnecessary edges from being detected.
+5. Beklenen Çıktı
 
-⸻
+Tespit edilen nesnelerin sınırlayıcı kutular, takip kimlikleri ve hareket bilgileriyle gösterildiği bir video.
 
-Lesson 12 – Adaptive Thresholding
+6. Sonuç
 
-1. Introduction
+Nesne takibi; trafik izleme, güvenlik sistemleri ve otomatik video analizi gibi alanlarda kullanılmaktadır.
 
-This lesson focuses on image thresholding techniques used to separate objects from their backgrounds.
+Ders 17 – Görüntü İşleme için Grafiksel Kullanıcı Arayüzü
+1. Giriş
 
-2. Objectives
+Bu derste, görüntü işleme işlemlerinin etkileşimli bir uygulama üzerinden kontrol edilmesini sağlayan grafiksel kullanıcı arayüzü geliştirilmektedir.
 
-* Understand binary thresholding.
-* Learn adaptive thresholding.
-* Understand Otsu thresholding.
-* Compare global and local thresholding.
-* Analyze different thresholding parameters.
+2. Amaçlar
+Grafiksel kullanıcı arayüzü geliştirmeyi öğrenmek.
+Video ve kamera girişlerini kullanmak.
+Görüntü işleme parametrelerini kontrol etmek.
+Etkileşimli kontrol elemanları oluşturmak.
+Gerçek zamanlı işlem sonuçlarını görüntülemek.
+Ekran görüntülerini ve işlenmiş videoları kaydetmek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+Tkinter
+CustomTkinter
+Pillow
+4. Uygulama
 
-3. Libraries Used
+Program, kullanıcıların video yükleyebildiği veya canlı kamera görüntüsü başlatabildiği etkileşimli bir uygulama oluşturmaktadır.
 
-* OpenCV
-* NumPy
+Arayüzde parlaklık, kontrast, güven skoru eşiği, oynatma hızı ve ilgi bölgesi seçimi için kontrol elemanları bulunmaktadır.
 
-4. Implementation
+Kullanıcılar ayrıca işlenmiş videoları kaydedebilmekte ve ekran görüntüleri alabilmektedir.
 
-The program compares fixed thresholding, Otsu thresholding, and adaptive thresholding. It also demonstrates Gaussian and mean adaptive thresholding methods.
+5. Beklenen Çıktı
 
-Different parameters can be adjusted during real-time processing.
+Kontrol paneli, canlı görüntü alanı, işlem ayarları ve analiz raporlarını içeren grafiksel bir uygulama.
 
-5. Expected Output
+6. Sonuç
 
-A comparison of the original image and the results obtained using different thresholding methods.
+Grafiksel kullanıcı arayüzleri, görüntü işleme sistemlerinin kullanımını kolaylaştırmakta ve bilgisayarlı görü algoritmalarının pratik uygulamalara entegre edilmesini sağlamaktadır.
 
-6. Conclusion
+Ders 18 – KVKK Kapsamında Yüz Maskeleme ve Gizlilik Koruması
+1. Giriş
 
-Adaptive thresholding is useful when images contain uneven lighting conditions because it calculates thresholds based on local image regions.
+Bu derste, görüntü ve videolardaki yüzlerin tespit edilerek maskelenmesi yoluyla kişisel gizliliğin korunması ele alınmaktadır.
 
-⸻
+2. Amaçlar
+Yüz tespitini anlamak.
+Kişisel gizlilik koruma tekniklerini öğrenmek.
+Gaussian bulanıklaştırma uygulamak.
+Mozaik efektleri oluşturmak.
+Tespit edilen yüz bölgelerini maskelemek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+OS
+Time
+4. Uygulama
 
-Lesson 13 – Morphological Image Processing
+Program, yüz tespit yöntemleri kullanarak görüntülerdeki yüz bölgelerini belirlemektedir.
 
-1. Introduction
+Tespit edilen bölgelere bulanıklaştırma, mozaikleme ve kapatma gibi farklı anonimleştirme yöntemleri uygulanmaktadır.
 
-This lesson introduces morphological operations used to clean binary images and improve object shapes.
+Kullanıcı, görüntü veya video işleme sırasında maskeleme yöntemleri arasında geçiş yapabilmektedir.
 
-2. Objectives
+5. Beklenen Çıktı
 
-* Understand binary image masks.
-* Learn morphological opening.
-* Learn morphological closing.
-* Understand noise removal.
-* Detect holes and connected regions.
+Tespit edilen yüzlerin farklı maskeleme teknikleri kullanılarak anonimleştirildiği görüntü veya video.
 
-3. Libraries Used
+6. Sonuç
 
-* OpenCV
-* NumPy
+Yüz maskeleme, video gözetimi, medya işleme ve kişisel verilerin korunması açısından önemli bir tekniktir. Ancak yalnızca yüzlerin maskelenmesi, her durumda tam anonimleştirme veya KVKK'ya uygunluk sağlandığı anlamına gelmez.
 
-4. Implementation
+Ders 19 – Su Yüzeyinde Hedef Tespiti
+1. Giriş
 
-The program creates a binary mask containing unwanted noise and holes. It applies morphological operations to remove small unwanted objects and improve the structure of the main object.
+Bu derste, görüntü işleme teknikleri kullanılarak su yüzeyindeki nesnelerin tespit edilmesi ele alınmaktadır.
 
-Contour hierarchy is also used to identify objects and holes.
+2. Amaçlar
+Su yüzeyi analizini anlamak.
+Renk tabanlı bölütleme yöntemini öğrenmek.
+Hareketli nesneleri tespit etmek.
+Görüntü kontrastını analiz etmek.
+Su yüzeyindeki olası hedefleri belirlemek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+4. Uygulama
 
-5. Expected Output
+Program, CLAHE yöntemi kullanarak görüntü görünürlüğünü iyileştirmekte ve renk bilgileri aracılığıyla su yüzeyini analiz etmektedir.
 
-A comparison of the original noisy mask and the cleaned mask after morphological processing.
+Su bölgesi diğer alanlardan ayrılmakta ve maskeleme teknikleri kullanılarak olası hedefler belirlenmektedir.
 
-6. Conclusion
+Tespit performansını iyileştirmek amacıyla renk ve hareket bilgileri birlikte değerlendirilebilmektedir.
 
-Morphological operations are important for cleaning binary images and preparing them for object detection and analysis.
+5. Beklenen Çıktı
 
-⸻
+Su bölgesinin, tespit edilen hedeflerin ve ilgili tespit maskelerinin gösterildiği işlenmiş bir video.
 
-Lesson 14 – Color Masking and Morphological Operations
+6. Sonuç
 
-1. Introduction
+Su yüzeyinde hedef tespiti, görüntü işleme tekniklerinin çevresel izleme ve otomatik görsel analiz uygulamalarında nasıl kullanılabileceğini göstermektedir.
 
-This lesson demonstrates how to detect specific colors in real-time video using HSV color segmentation and morphological operations.
+Ders 20 – Otonom Karar Destek Sistemi
+1. Giriş
 
-2. Objectives
+Bu derste, tespit edilen nesnelerin konumlarını ve hareketlerini analiz ederek anlamlı bilgiler üreten otonom bir karar destek sistemi geliştirilmektedir.
 
-* Understand RGB and HSV color spaces.
-* Learn color thresholding.
-* Create color masks.
-* Apply morphological opening and closing.
-* Remove unwanted noise from masks.
+2. Amaçlar
+Otonom görsel analiz kavramını anlamak.
+Nesne tespiti ve takibini öğrenmek.
+Nesne konumlarını hesaplamak.
+Mesafe ve hız tahmini yapmak.
+Karar süreçlerini destekleyen bilgiler üretmek.
+Analiz sonuçlarını kaydetmek.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+JSON
+Math
+Collections
+4. Uygulama
 
-3. Libraries Used
+Program, video kareleri boyunca nesneleri tespit etmekte ve takip etmektedir.
 
-* OpenCV
-* NumPy
+Tespit edilen nesnelere kimlik numaraları atanmakta ve hareketleri hesaplanmaktadır.
 
-4. Implementation
+Kalibrasyon bilgileri kullanılarak mesafe ve hız tahminleri yapılmaktadır.
 
-The program captures video from a camera and converts frames into HSV color space. Trackbars allow users to adjust Hue, Saturation, and Value thresholds.
+Elde edilen sonuçlar, daha sonra analiz edilmek üzere JSON formatında kaydedilebilmektedir.
 
-The resulting color mask is cleaned using morphological operations before being applied to the original image.
+5. Beklenen Çıktı
 
-5. Expected Output
+Takip edilen nesnelerin, kimlik numaralarının, hareket ölçümlerinin ve analiz bilgilerinin gösterildiği bir video ekranı.
 
-A live display showing the camera image, raw color mask, cleaned mask, and final detected color regions.
+6. Sonuç
 
-6. Conclusion
+Otonom karar destek sistemleri, bilgisayarlı görü teknolojilerinin görsel verileri anlamlı bilgilere dönüştürerek otomatik izleme ve karar verme süreçlerini nasıl destekleyebileceğini göstermektedir.
 
-Color masking is useful for object segmentation, color recognition, and automated visual inspection.
+Ders 21 – YOLOv8 ile Gerçek Zamanlı Nesne Tespiti
+1. Giriş
 
-⸻
+Bu derste, YOLOv8 derin öğrenme modeli kullanılarak gerçek zamanlı nesne tespiti gerçekleştirilmektedir.
 
-Lesson 15 – Contour Detection, Bounding Boxes and Centroids
+2. Amaçlar
+Derin öğrenme tabanlı nesne tespitini anlamak.
+YOLOv8 modelinin çalışma prensibini öğrenmek.
+Gerçek zamanlı videoda nesneleri tespit etmek.
+Güven skorlarını anlamak.
+Trafikle ilgili nesneleri belirlemek.
+Tespit hassasiyetini ayarlamak.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+Ultralytics YOLOv8
+PyTorch
+4. Uygulama
 
-1. Introduction
+Program, önceden eğitilmiş bir YOLOv8 modelini yükleyerek kamera veya video kaynağından alınan görüntü karelerini işlemektedir.
 
-This lesson focuses on detecting objects using contours and calculating their positions and dimensions.
+Model, nesneleri tespit ederek sınırlayıcı kutular, sınıf etiketleri ve güven skorları oluşturmaktadır.
 
-2. Objectives
+Sistem ayrıca güven skoru eşiğinin ayarlanmasına ve trafikle ilgili nesne sınıflarının filtrelenmesine olanak sağlamaktadır.
 
-* Understand contour detection.
-* Learn bounding box calculation.
-* Calculate object centroids.
-* Identify separate objects.
-* Filter objects according to their area.
+5. Beklenen Çıktı
 
-3. Libraries Used
+Tespit edilen nesnelerin sınırlayıcı kutular, sınıf etiketleri ve güven skorlarıyla gösterildiği gerçek zamanlı video ekranı.
 
-* OpenCV
-* NumPy
+6. Sonuç
 
-4. Implementation
+YOLOv8, gerçek zamanlı nesne tespiti için etkili bir yaklaşım sunmaktadır. Trafik izleme, güvenlik ve akıllı ulaşım sistemleri gibi alanlarda kullanılabilmektedir.
 
-The program converts images into grayscale, applies Gaussian smoothing, and creates a binary mask using thresholding.
+Ders 22 – Gerçek Zamanlı Yol Güvenliği Analizi
+1. Giriş
 
-Morphological operations remove unwanted noise. Contours are then detected and used to calculate bounding boxes and centroid coordinates.
+Bu derste, YOLO tabanlı nesne tespiti ve nesne takibi kullanılarak gerçek zamanlı bir yol güvenliği analiz sistemi geliştirilmektedir.
 
-5. Expected Output
+2. Amaçlar
+Akıllı trafik izleme sistemlerini anlamak.
+Araçları gerçek zamanlı olarak tespit etmek.
+Araçları video kareleri boyunca takip etmek.
+Farklı araç kategorilerini belirlemek.
+Trafik şeritlerindeki hareketliliği analiz etmek.
+Trafik yoğunluğunu tahmin etmek.
+Trafik izleme raporları oluşturmak.
+3. Kullanılan Kütüphaneler
+OpenCV
+NumPy
+Ultralytics YOLO
+PyTorch
+LAP
+JSON
+Collections
+4. Uygulama
 
-An image showing detected objects with rectangular bounding boxes and center points.
+Program, otomobil, motosiklet, otobüs ve kamyon gibi araçları tespit etmek amacıyla YOLO modelini kullanmaktadır.
 
-6. Conclusion
+Bir takip algoritması, araçlara benzersiz kimlik numaraları atayarak hareketlerini izlemektedir.
 
-Contour detection is an important technique in computer vision for identifying, measuring, and locating objects.
+Sistem, önceden belirlenen trafik şeritlerini analiz etmekte, araç hareketliliğini hesaplamakta ve trafik yoğunluğunu tahmin etmektedir.
 
-⸻
+Performans bilgileri ve trafik istatistikleri JSON formatında kaydedilebilmektedir.
 
-Lesson 16 – Object Tracking
+5. Beklenen Çıktı
 
-1. Introduction
+Tespit edilen araçların, takip bilgilerinin, şerit hareketliliğinin, trafik yoğunluğunun ve performans istatistiklerinin gösterildiği gerçek zamanlı bir trafik izleme ekranı.
 
-This lesson demonstrates object tracking across video frames. The system assigns unique identification numbers to detected objects and follows their movement.
+6. Sonuç
 
-2. Objectives
+Bu proje, bilgisayarlı görü ve derin öğrenme teknolojilerinin birleştirilerek akıllı ulaşım sistemlerinin geliştirilmesinde ve yol güvenliği analizlerinin desteklenmesinde nasıl kullanılabileceğini göstermektedir.
 
-* Understand object tracking.
-* Detect moving objects.
-* Calculate object centroids.
-* Assign unique object IDs.
-* Track object movement across frames.
+GENEL PROJE BİLGİLERİ
+Kullanılan Temel Teknolojiler
+Python
+OpenCV
+NumPy
+Bilgisayarlı Görü (Computer Vision)
+Görüntü İşleme (Image Processing)
+Derin Öğrenme (Deep Learning)
+YOLOv8
+Genel Öğrenme Kazanımları
 
-3. Libraries Used
+Bu proje kapsamında gerçekleştirilen 22 uygulamalı ders sayesinde görüntü işleme, görüntü iyileştirme, gürültü giderme, nesne tespiti, nesne takibi, gerçek zamanlı video analizi ve bilgisayarlı görü uygulamaları alanlarında teorik bilgi ve pratik beceriler kazanılmıştır.
 
-* OpenCV
-* NumPy
+Python programlama dili ile OpenCV ve NumPy kütüphaneleri kullanılarak çeşitli görüntü işleme algoritmaları uygulanmıştır.
 
-4. Implementation
+Ayrıca YOLOv8 derin öğrenme modeli kullanılarak gerçek zamanlı nesne tespiti ve trafik analizi uygulamaları geliştirilmiştir.
 
-The program uses a center-based tracking method. It calculates the center point of each detected object and compares its position with previously detected objects.
+Bu çalışmalar, görüntü işleme ve bilgisayarlı görü teknolojilerinin mühendislik alanındaki pratik kullanımının anlaşılmasına katkı sağlamıştır.
 
-When a matching object is found, its existing ID is maintained. New objects receive new identification numbers.
-
-5. Expected Output
-
-A video showing detected objects with bounding boxes, tracking IDs, and movement information.
-
-6. Conclusion
-
-Object tracking is useful in traffic monitoring, surveillance, and automated video analysis.
-
-⸻
-
-Lesson 17 – Graphical User Interface for Image Processing
-
-1. Introduction
-
-This lesson develops a graphical user interface for controlling image processing operations through an interactive application.
-
-2. Objectives
-
-* Understand GUI development.
-* Learn video and camera input.
-* Control image processing parameters.
-* Create interactive controls.
-* Display real-time processing results.
-* Save screenshots and processed videos.
-
-3. Libraries Used
-
-* OpenCV
-* NumPy
-* Tkinter
-* CustomTkinter
-* Pillow
-
-4. Implementation
-
-The program creates an interactive application where users can upload videos or start a live camera.
-
-The interface includes controls for brightness, contrast, confidence threshold, playback speed, and region-of-interest selection. Users can also record processed videos and save screenshots.
-
-5. Expected Output
-
-A graphical application containing a control panel, live image display, processing settings, and analysis reports.
-
-6. Conclusion
-
-GUI development makes image processing systems easier to operate and demonstrates how computer vision algorithms can be integrated into practical applications.
-
-⸻
-
-Lesson 18 – KVKK Face Masking and Privacy Protection
-
-1. Introduction
-
-This lesson focuses on protecting personal privacy by detecting and masking faces in images and videos.
-
-2. Objectives
-
-* Understand face detection.
-* Learn privacy protection techniques.
-* Apply Gaussian blur.
-* Apply mosaic effects.
-* Mask detected facial regions.
-
-3. Libraries Used
-
-* OpenCV
-* NumPy
-* OS
-* Time
-
-4. Implementation
-
-The program uses face detection to identify facial regions. It applies different anonymization methods, including blur, mosaic, and covering the detected regions.
-
-The user can switch between masking methods while processing images or video.
-
-5. Expected Output
-
-An image or video in which detected faces are anonymized using different masking techniques.
-
-6. Conclusion
-
-Face masking is an important privacy protection technique in video surveillance, media processing, and personal data protection.
-
-⸻
-
-Lesson 19 – Water Surface Target Detection
-
-1. Introduction
-
-This lesson demonstrates target detection on water surfaces using image processing techniques.
-
-2. Objectives
-
-* Understand water surface analysis.
-* Learn color-based segmentation.
-* Detect moving objects.
-* Analyze image contrast.
-* Identify possible targets on water surfaces.
-
-3. Libraries Used
-
-* OpenCV
-* NumPy
-
-4. Implementation
-
-The program improves image visibility using CLAHE and analyzes the water region using color information.
-
-It separates the water surface from other regions and applies masking techniques to identify potential targets. Color and motion information can be combined to improve detection.
-
-5. Expected Output
-
-A processed video showing the water region, detected targets, and relevant detection masks.
-
-6. Conclusion
-
-Water surface target detection demonstrates how image processing can support environmental monitoring, surveillance, and automated visual analysis.
-
-⸻
-
-Lesson 20 – Autonomous Decision Support System
-
-1. Introduction
-
-This lesson develops an autonomous decision support system that analyzes detected objects and their movement to generate useful information.
-
-2. Objectives
-
-* Understand autonomous visual analysis.
-* Learn object detection and tracking.
-* Calculate object positions.
-* Estimate distance and speed.
-* Generate decision-related information.
-* Save analysis results.
-
-3. Libraries Used
-
-* OpenCV
-* NumPy
-* JSON
-* Math
-* Collections
-
-4. Implementation
-
-The program detects and tracks objects across video frames. It assigns identification numbers to detected objects and calculates their movement.
-
-Using calibration information, the system estimates distances and speeds. The results can be recorded in structured JSON format for further analysis.
-
-5. Expected Output
-
-A video display containing tracked objects, identification numbers, movement measurements, and analysis information.
-
-6. Conclusion
-
-Autonomous decision support systems demonstrate how computer vision can transform visual data into meaningful information for automated monitoring and decision-making.
-
-⸻
-
-Lesson 21 – Real-Time Object Detection Using YOLOv8
-
-1. Introduction
-
-This lesson introduces real-time object detection using the YOLOv8 deep learning model.
-
-2. Objectives
-
-* Understand deep learning-based object detection.
-* Learn how YOLOv8 works.
-* Detect objects in real-time video.
-* Understand confidence scores.
-* Identify traffic-related objects.
-* Adjust detection sensitivity.
-
-3. Libraries Used
-
-* OpenCV
-* NumPy
-* Ultralytics YOLOv8
-* PyTorch
-
-4. Implementation
-
-The program loads a pretrained YOLOv8 model and processes video frames from a camera or video source.
-
-The model identifies objects and generates bounding boxes, class labels, and confidence scores. The system also allows users to adjust the confidence threshold and filter traffic-related object classes.
-
-5. Expected Output
-
-A real-time video display showing detected objects with bounding boxes, labels, and confidence scores.
-
-6. Conclusion
-
-YOLOv8 provides an effective approach to real-time object detection and has applications in traffic monitoring, surveillance, and intelligent transportation systems.
-
-⸻
-
-Lesson 22 – Real-Time Road Safety Analysis
-
-1. Introduction
-
-This lesson develops a real-time road safety analysis system using YOLO-based object detection and object tracking.
-
-2. Objectives
-
-* Understand intelligent traffic monitoring.
-* Detect vehicles in real-time.
-* Track vehicles across video frames.
-* Identify different vehicle categories.
-* Analyze traffic lane activity.
-* Estimate traffic density.
-* Generate traffic monitoring reports.
-
-3. Libraries Used
-
-* OpenCV
-* NumPy
-* Ultralytics YOLO
-* PyTorch
-* LAP
-* JSON
-* Collections
-
-4. Implementation
-
-The program uses a YOLO model to detect vehicles such as cars, motorcycles, buses, and trucks.
-
-A tracking algorithm assigns unique IDs to vehicles and follows their movement. The system analyzes predefined road lanes, calculates vehicle activity, and estimates traffic density.
-
-Performance information and traffic statistics can also be recorded in JSON format.
-
-5. Expected Output
-
-A real-time road monitoring display showing detected vehicles, tracking information, lane activity, traffic density, and performance statistics.
-
-6. Conclusion
-
-This project demonstrates how computer vision and deep learning can be combined to develop intelligent transportation systems and support road safety analysis.
-
-⸻
-
-General Project Information
-
-Main Technologies
-
-* Python
-* OpenCV
-* NumPy
-* Computer Vision
-* Image Processing
-* Deep Learning
-* YOLOv8
-
-Overall Learning Outcomes
-
-Through these 22 practical lessons, I developed knowledge and practical skills in image processing, image enhancement, noise reduction, object detection, object tracking, real-time video analysis, and computer vision applications.
-
-Author
+Hazırlayan
 
 Roda Abokor
 
-Electrical and Electronics Engineering Student
+Elektrik-Elektronik Mühendisliği Öğrencisi
 
-Repository
+GitHub Deposu
 
 Goruntu-Isleme – Image Processing Projects
