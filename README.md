@@ -1,5 +1,5 @@
 # Goruntu-Isleme
-Python ve OpenCV ile Görüntü İşleme Projeleri
+ders1 Python ve OpenCV ile Görüntü İşleme Projeleri
 7 Renkli Daire Çizimi – Python Turtle
 
 Açıklama:
